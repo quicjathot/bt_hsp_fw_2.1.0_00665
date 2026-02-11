@@ -9295,12 +9295,6 @@ Version: 5.8.4.7720
 
 License: Redistributable. See LICENCE.lenovo for details
 
-File: HP/ish/ish_lnlm_12128606.bin
-Link: intel/ish/ish_lnlm_12128606.bin -> ../../HP/ish/ish_lnlm_12128606.bin
-Version: 5.8.200.7720_1029
-
-License: Redistributable. See LICENCE.HP for details
-
 File: dell/ish/ish_lnlm_39ceeaf8_58.7727.0.bin
 Link: intel/ish/ish_lnlm_39ceeaf8.bin -> ../../dell/ish/ish_lnlm_39ceeaf8_58.7727.0.bin
 
